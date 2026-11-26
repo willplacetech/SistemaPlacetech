@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sistema.placetech.com.br/sitemap.xml

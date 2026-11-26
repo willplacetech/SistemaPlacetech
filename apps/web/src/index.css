@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 220 30% 12%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 12%;
+    --card-hover: 210 20% 99%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 12%;
+    
+    --primary: 30 95% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 220 15% 90%;
+    --secondary-foreground: 220 30% 15%;
+    
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 15% 40%;
+    
+    --accent: 30 95% 55%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 30 95% 55%;
+    
+    --radius: 1rem;
+    
+    /* Form Validation States */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Payment Status Tokens */
+    --status-pending: 45 93% 47%;
+    --status-pending-foreground: 0 0% 10%;
+    --status-paid: 142 71% 45%;
+    --status-paid-foreground: 0 0% 100%;
+    --status-overdue: 0 84% 60%;
+    --status-overdue-foreground: 0 0% 100%;
+
+    /* Action Colors */
+    --action-orange: 24 95% 53%;
+    --action-orange-foreground: 0 0% 100%;
+
+    /* Chart Colors */
+    --chart-1: 30 95% 55%;
+    --chart-2: 175 70% 40%;
+    --chart-3: 220 70% 50%;
+    --chart-4: 340 70% 55%;
+    --chart-5: 45 90% 50%;
+  }
+
+  .dark {
+    --background: 220 30% 8%;
+    --foreground: 210 20% 98%;
+    
+    --card: 220 30% 11%;
+    --card-foreground: 210 20% 98%;
+    --card-hover: 220 30% 13%;
+    
+    --popover: 220 30% 11%;
+    --popover-foreground: 210 20% 98%;
+    
+    --primary: 30 95% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 210 20% 98%;
+    
+    --muted: 220 20% 16%;
+    --muted-foreground: 220 15% 65%;
+    
+    --accent: 30 95% 55%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 30 95% 55%;
+    
+    /* Form Validation States */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Payment Status Tokens */
+    --status-pending: 45 93% 47%;
+    --status-pending-foreground: 0 0% 10%;
+    --status-paid: 142 71% 45%;
+    --status-paid-foreground: 0 0% 100%;
+    --status-overdue: 0 84% 60%;
+    --status-overdue-foreground: 0 0% 100%;
+
+    /* Action Colors */
+    --action-orange: 24 95% 53%;
+    --action-orange-foreground: 0 0% 100%;
+
+    /* Chart Colors */
+    --chart-1: 30 95% 55%;
+    --chart-2: 175 70% 40%;
+    --chart-3: 220 70% 50%;
+    --chart-4: 340 70% 55%;
+    --chart-5: 45 90% 50%;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Outfit", sans-serif;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-action {
+    @apply transition-all duration-300 font-medium;
+  }
+  
+  .btn-action:hover:not(:disabled) {
+    @apply transform -translate-y-[2px] shadow-md;
+  }
+
+  .btn-action:active:not(:disabled) {
+    @apply transform scale-[0.98] shadow-sm;
+  }
+
+  .btn-action:disabled {
+    @apply opacity-50 cursor-not-allowed text-muted-foreground bg-muted hover:bg-muted hover:text-muted-foreground hover:shadow-none hover:transform-none border-none;
+  }
+
+  .card-interactive {
+    @apply transition-all duration-300 border border-border bg-card hover:bg-[hsl(var(--card-hover))] hover:shadow-lg hover:-translate-y-1 cursor-pointer rounded-2xl;
+  }
+
+  /* Form Validation Classes */
+  .input-error {
+    @apply border-destructive focus-visible:ring-destructive;
+  }
+  
+  .text-error {
+    @apply text-sm text-destructive font-medium mt-1;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .tabular-nums-custom {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Animations */
+  @keyframes slideInUp {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
+  .animate-slide-in-up {
+    animation: slideInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-fade-out {
+    animation: fadeOut 0.3s ease-in forwards;
+  }
+}

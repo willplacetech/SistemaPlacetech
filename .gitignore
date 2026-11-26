@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+!**/.env.example
+apps/pocketbase/pb_data/
+apps/pocketbase/pb_backups/
+apps/pocketbase/pocketbase
+apps/pocketbase/pocketbase.exe
+apps/pocketbase/pocketbase_*.zip
+*.log

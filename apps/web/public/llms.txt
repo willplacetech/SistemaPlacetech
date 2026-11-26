@@ -1,0 +1,12 @@
+## Pages
+- [Backup & Exportação | Placetech](/backup): Área segura para exportar o código-fonte e o banco de dados do sistema. Acesso restrito a administradores.
+- [Cadastros - Placetech](/cadastros): Cadastros de produtos e clientes. Consulte, crie e edite dados cadastrais diretamente.
+- [Compras - Placetech](/compras): Gerencie compras pendentes no sistema Placetech.
+- [Contas a Receber - Placetech](/contas-a-receber): Gerencie contas a receber no sistema Placetech. Acompanhe parcelas e dê baixa em pagamentos.
+- [Dashboard Gerencial - Placetech](/): Visão geral de métricas, comissões e vendas da Placetech.
+- [Faturamento - Placetech](/faturamento): Gerencie faturamento de pedidos no sistema Placetech. Emita notas fiscais e gere parcelas.
+- [Login - Placetech](/login): Faça login no sistema Placetech para gerenciar pedidos, compras e faturamento.
+- [Orçamentos - Placetech](/orcamentos): Crie e gerencie propostas comerciais com IA.
+- [Pedidos - Placetech](/pedidos): Gerencie pedidos no sistema Placetech. Crie novos pedidos e acompanhe o status.
+- [Relatórios - Placetech](/relatorios): Relatórios gerenciais de faturamento, margem, vendedores, clientes, produtos, frete e comissões.
+- [Usuários | Placetech](/usuarios): Gerenciamento de usuários e perfis de acesso do sistema Placetech.
